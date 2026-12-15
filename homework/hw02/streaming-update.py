@@ -83,7 +83,7 @@ result = counts.select(
 stream = (
     result.writeStream
     .format("console")
-    .outputMode("complete")
+    .outputMode("update")
     .option("truncate", False)
     .option("numRows", 100)
     .option("checkpointLocation", str(checkpoint_dir))
